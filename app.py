@@ -227,7 +227,7 @@ with col2:
             
             # Celebration effect
             if number % 2 == 0:
-                st.balloons()
+                st.snow()
             else:
                 st.snow()
         else:
